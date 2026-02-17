@@ -24,7 +24,7 @@ X-to-Markdown Copier 是一款 Tampermonkey (油猴) 脚本，专门为 X (Twitt
 #### 方式一：GreasyFork (推荐)
 
 1. 安装 [Tampermonkey 扩展](https://www.tampermonkey.net/)
-2. 访问 [GreasyFork 脚本页面](https://greasyfork.org/scripts/xxxxxx)
+2. 访问 [GreasyFork 脚本页面](https://greasyfork.org/en/scripts/566521-x-to-markdown-copier)
 3. 点击安装
 
 #### 方式二：GitHub
@@ -109,7 +109,7 @@ X-to-Markdown Copier is a Tampermonkey script designed for X (Twitter) users. It
 #### Method 1: GreasyFork (Recommended)
 
 1. Install [Tampermonkey extension](https://www.tampermonkey.net/)
-2. Visit the [GreasyFork script page](https://greasyfork.org/scripts/xxxxxx)
+2. Visit the [GreasyFork script page](https://greasyfork.org/en/scripts/566521-x-to-markdown-copier)
 3. Click Install
 
 #### Method 2: GitHub
